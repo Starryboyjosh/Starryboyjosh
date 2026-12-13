@@ -9,7 +9,7 @@
 
 <p align="center">
   <img src="assets/starterra.gif" width="48%" alt="Starterra" />
-  <img src="assets/holomind.gif" width="48%" alt="Holomind" />
+  <a href="https://github.com/Starryboyjosh/Holograma"><img src="assets/holomind.gif" width="48%" alt="Holomind" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/Starryboyjosh/Hierarchia"><img src="assets/hierarchia.gif" width="48%" alt="Hierarchia" /></a>
