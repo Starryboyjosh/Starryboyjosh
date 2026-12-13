@@ -5,7 +5,7 @@
 ## Featured Projects
 
 <p align="center">
-  <img src="assets/pixel-v2/starterra.gif" width="48%" alt="Starterra" />
+  <a href="https://github.com/Starryboyjosh/STARTERRA"><img src="assets/pixel-v2/starterra.gif" width="48%" alt="Starterra" /></a>
   <a href="https://github.com/Starryboyjosh/Holograma"><img src="assets/pixel-v2/holomind.gif" width="48%" alt="Holomind" /></a>
 </p>
 <p align="center">
