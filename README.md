@@ -2,6 +2,9 @@
   <img src="assets/starfetch.gif" width="100%" alt="Starryboyjosh profile header" />
 </p>
 
+<p align="center"><em>Still the kids we used to be.</em></p>
+<p align="center"><a href="https://www.linkedin.com/in/joshua-isaula-aa39a644b/">LinkedIn</a> · <a href="https://www.instagram.com/corto_mental_ilustrado/">Instagram</a> · <a href="https://x.com/Cortomental">X</a></p>
+
 <p align="center"><b>Student · Developer · Maker · Robotist</b></p>
 <p align="center">Building useful, cute, and open technology.</p>
 
@@ -17,14 +20,5 @@
 </p>
 <p align="center">
   <a href="https://github.com/Starryboyjosh/Design-Sorter"><img src="assets/design-sorter.gif" width="48%" alt="Design-Sorter" /></a>
-  <img src="assets/catalog-skill-sorter.gif" width="48%" alt="Catalog Skill Sorter" />
+  <a href="https://github.com/Starryboyjosh/skill-catalog-sorter"><img src="assets/catalog-skill-sorter.gif" width="48%" alt="Catalog Skill Sorter" /></a>
 </p>
-
-## Quick Recap
-
-- **ONDIGITAL** — Co-founder.
-- **Sans Services** — IT Infrastructure & Cloud Support internship.
-- **WRO Honduras 2025** — National champion.
-- **Holomind 2026** — 3rd place at technology fair.
-
-<p align="center"><em>Still the kids we used to be.</em></p>
