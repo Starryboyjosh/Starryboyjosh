@@ -1,12 +1,6 @@
 <p align="center">
-  <img src="assets/pixel-v2/starfetch.gif" width="100%" alt="Starryboyjosh profile header" />
+  <img src="assets/fastfetch.gif" width="100%" alt="Starryboyjosh profile header" />
 </p>
-
-<p align="center"><em>Still the kids we used to be.</em></p>
-<p align="center"><a href="https://www.linkedin.com/in/joshua-isaula-aa39a644b/">LinkedIn</a> · <a href="https://www.instagram.com/corto_mental_ilustrado/">Instagram</a> · <a href="https://x.com/Cortomental">X</a></p>
-
-<p align="center"><b>Student · Developer · Maker · Robotist</b></p>
-<p align="center">Building useful, cute, and open technology.</p>
 
 ## Featured Projects
 

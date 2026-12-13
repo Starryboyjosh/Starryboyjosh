@@ -1,0 +1,36 @@
+name: Refresh Starfetch
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/refresh_starfetch.py'
+      - '.github/workflows/starfetch.yml'
+      - 'assets/fastfetch-template.gif'
+permissions:
+  contents: write
+concurrency:
+  group: starfetch-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install renderer
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install Pillow==11.3.0
+      - name: Render public activity
+        run: .venv/bin/python scripts/refresh_starfetch.py
+      - name: Commit changed header only
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/fastfetch.gif
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh public Starfetch activity'
+          git push origin HEAD:main
