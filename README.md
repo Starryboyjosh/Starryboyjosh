@@ -77,8 +77,8 @@ I'm a technical high school graduate with experience building software for busin
   </tr>
   <tr>
     <td align="center">
-      <a href="https://github.com/Starryboyjosh/STARTERRA"><img src="https://raw.githubusercontent.com/Starryboyjosh/STARTERRA/main/Media/prototype.webp" width="320" alt="Physical Starterra gardening robot prototype" /></a>
-      <br><sub>Physical robot prototype</sub>
+      <a href="https://github.com/Starryboyjosh/STARTERRA"><img src="https://raw.githubusercontent.com/Starryboyjosh/STARTERRA/main/Media/field-test.webp" width="320" alt="Starterra robot mobility test outdoors" /></a>
+      <br><sub>Outdoor mobility test</sub>
     </td>
     <td valign="top">
       <h3><a href="https://github.com/Starryboyjosh/STARTERRA">Starterra</a></h3>
